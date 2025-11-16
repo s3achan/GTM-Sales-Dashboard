@@ -14,9 +14,11 @@ A Streamlit app for analyzing sales data—key metrics, trends, and visualizatio
 3. `streamlit run app.py`
 
 ## Deployment
-Hosted on [Streamlit Community Cloud](https://your-app-link.streamlit.app).
+Hosted on [Streamlit Community Cloud](https://s3achan-gtm-sales-dashboard.streamlit.app).
 
 ## Why Built
 Demonstrates scalable GTM pipelines & self-serve BI for cross-functional teams (Sales/Marketing).
 
 ![Screenshot](screenshot.png)  <!-- Add a screenshot -->
+
+

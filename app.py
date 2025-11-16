@@ -3,6 +3,9 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 
+import warnings
+warnings.filterwarnings("ignore", message=".*deprecated.*config.*")
+
 # ------------------------------------------------------------------
 # CONFIG
 # ------------------------------------------------------------------
@@ -206,7 +209,7 @@ with c2:
     )
     st.dataframe(
         top_cust.style.format({"REVENUE": "${:,.0f}"}),
-        width="stretch",
+        width=True,
     )
 
 # ------------------------------------------------------------------
