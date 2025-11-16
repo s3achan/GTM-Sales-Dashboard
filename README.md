@@ -19,6 +19,5 @@ Hosted on [Streamlit Community Cloud](https://s3achan-gtm-sales-dashboard.stream
 ## Why Built
 Demonstrates scalable GTM pipelines & self-serve BI for cross-functional teams (Sales/Marketing).
 
-![Screenshot](screenshot.png)  <!-- Add a screenshot -->
-
+<img width="1325" height="873" alt="image" src="https://github.com/user-attachments/assets/1f0d88ff-5bd1-4482-b2db-ee6b2af3c1dd" />
 
